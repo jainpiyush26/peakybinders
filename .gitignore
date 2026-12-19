@@ -96,3 +96,10 @@ secrets.*
 
 # --- Claude Code ---
 .claude/settings.local.json
+
+# --- Rust ---
+target/
+
+# --- Node / web ---
+node_modules/
+*.tsbuildinfo

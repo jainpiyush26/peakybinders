@@ -4,7 +4,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
-Pre-implementation. The repo contains only `plan.md` (the design and build order) and `.gitignore`. There is no code, build system or test suite yet, so there are no build, lint or test commands to record. Update this file as the scaffold lands. Read `plan.md` before starting work, and treat its decisions as settled unless the user says otherwise.
+The scaffold (build step 1 in `plan.md`) is in place, but the scanner, store and UI are placeholders. Read `plan.md` before starting work, and treat its decisions as settled unless the user says otherwise.
+
+## Commands
+
+- `uv sync`: install Python deps and build the Rust extension (`peakybinder._scanner`) in editable mode. Re-run after changing Rust code.
+- `uv run pytest`: run Python tests. Run one with `uv run pytest tests/test_api.py::test_health`.
+- `uv run ruff format . && uv run ruff check --fix .`: format and lint.
+- `uv run peakybinder serve`: run the API, plus the built UI if `web/dist` exists.
+- `cd web && npm install && npm run build`: build the frontend to `web/dist`. `npm run dev` starts Vite, which proxies `/api` to port 8000.
+- `cargo` commands run inside `scanner/`.
 
 ## Conventions
 
