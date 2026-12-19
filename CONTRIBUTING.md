@@ -17,10 +17,10 @@ uv run ruff check --fix .
 
 ## Workflow
 
-- Branch from `main`. Do not commit directly to `main` once the project scaffold exists.
+- Work on `main` and push to `origin/main` by default. Use a separate branch only when a maintainer has created one for the change.
 - Keep each commit and pull request focused on one change.
 - Write commit messages in the imperative mood, for example "Add hardlink dedupe to scanner".
-- Open a pull request against `main`, and describe what changed and why.
+- If you are working on a maintainer-created branch, open a pull request against `main` and describe what changed and why.
 
 ## Tests
 
